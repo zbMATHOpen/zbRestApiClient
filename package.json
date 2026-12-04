@@ -1,0 +1,25 @@
+{
+  "name": "zbrestapiclient",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "generate": "./generate-client.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zbMATHOpen/zbRestApiClient.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/zbMATHOpen/zbRestApiClient/issues"
+  },
+  "homepage": "https://github.com/zbMATHOpen/zbRestApiClient#readme",
+  "devDependencies": {
+    "@openapitools/openapi-generator-cli": "2.40.0"
+  }
+}

@@ -1,0 +1,40 @@
+line-length = 79
+indent-width = 4
+target-version = "py39"
+
+exclude = [
+  ".git",
+  ".venv",
+  ".idea",
+  "__pycache__",
+  "generated-client-metadata",
+  "node_modules",
+  "src/zbmath_client/generated",
+  "venv",
+]
+
+[lint]
+# PEP 8 plus some small extras
+select = [
+  "E", # pycodestyle errors (PEP 8)
+  "W", # pycodestyle warnings
+  "F", # pyflakes
+  "I", # isort
+  "B", # flake8-bugbear
+  # "UP", # pyupgrade # add if pydanticv2 is available
+  "C4", # flake8-comprehensions
+  "SIM", # flake8-simplifications
+  "RUF", # ruff specific rules
+  "C90", # McCabe complexity
+]
+ignore = [
+  "UP031", # sometimes we want % formatting
+]
+
+[lint.isort]
+combine-as-imports = true
+force-sort-within-sections = true
+known-first-party = ["zbmath_client"]
+
+[lint.pyupgrade]
+keep-runtime-typing = true

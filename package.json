@@ -20,6 +20,6 @@
   },
   "homepage": "https://github.com/zbMATHOpen/zbRestApiClient#readme",
   "devDependencies": {
-    "@openapitools/openapi-generator-cli": "2.44.0"
+    "@openapitools/openapi-generator-cli": "2.44.1"
   }
 }

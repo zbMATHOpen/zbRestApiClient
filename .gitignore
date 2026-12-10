@@ -165,3 +165,11 @@ cython_debug/
 
 # node modules from openapi generator
 node_modules/
+
+# macOS general stuff
+.DS_Store
+.localized
+__MACOSX/
+.AppleDouble
+.LSOverride
+Icon?
